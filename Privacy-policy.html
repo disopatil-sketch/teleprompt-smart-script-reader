@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TelePrompt: Smart Script Reader</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b0f17;
+      --card: #111827;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --border: #1f2937;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #faf8f4;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #d97706;
+        --border: #e5e0d5;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin-top: 1.75rem;
+      font-size: 1.15rem;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    strong {
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>TelePrompt – Smart Script Reader</strong> &bull; Effective Date: December 16, 2026</p>
+
+    <p>
+      TelePrompt – Smart Script Reader ("TelePrompt", "we", "our") is built as an offline-first
+      teleprompter and script-reading application. We do not require account registration or login,
+      and we do not operate servers that collect or store your personal scripts or video recordings.
+    </p>
+
+    <h2>1. Local Data Storage</h2>
+    <ul>
+      <li><strong>Scripts, Folders &amp; Reading Presets:</strong> Stored locally on your device using Android Room Database and Jetpack DataStore.</li>
+      <li><strong>Imported &amp; Exported Files:</strong> Files you import (TXT, PDF, DOCX) or export/back up (TXT, PDF, JSON) are accessed solely through the Android Storage Access Framework (SAF) when selected by you.</li>
+      <li><strong>Video Recordings:</strong> When you use Script Reading &amp; Video Recording mode, recorded MP4 clips are saved directly to your device's local storage (<code>Movies/TelePrompt</code>) and never uploaded by the app.</li>
+    </ul>
+
+    <h2>2. Device Permissions Used</h2>
+    <ul>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only when you enable Voice-Controlled Scrolling (via Android Speech Recognition) or record audio during video capture.</li>
+      <li><strong>Camera (<code>CAMERA</code>):</strong> Used only when you open the Script Reading &amp; Video Recording screen to preview and record video locally.</li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Optional permission used strictly when you launch the Always-On-Top Floating Teleprompter window.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used to display the active foreground service control notification while the system floating teleprompter window is running.</li>
+    </ul>
+
+    <h2>3. Advertising (Google AdMob)</h2>
+    <p>
+      The free version of TelePrompt uses <strong>Google AdMob</strong> to display banner, native, and
+      interstitial advertisements on non-reading screens. Advertisements are never shown while you
+      are actively reading or recording a script. Google AdMob may collect device identifiers,
+      coarse location, and interaction data in accordance with
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+      Upgrading to TelePrompt Premium disables all advertisements.
+    </p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>
+      TelePrompt does not knowingly collect personal information from children under 13 (or the
+      applicable age of digital consent in your jurisdiction).
+    </p>
+
+    <h2>5. Changes &amp; Contact</h2>
+    <p>
+      We may update this Privacy Policy from time to time as features evolve. If you have questions
+      or requests regarding privacy, contact us at
+      <a href="mailto:support@telepromptreader.app">support@telepromptreader.app</a>.
+    </p>
+  </main>
+</body>
+</html>
