@@ -1,0 +1,6 @@
+{
+  "name": "TelePrompt",
+  "description": "Smart Script Reader — Dedicated offline teleprompter, script editor, voice-controlled scrolling, and floating script reader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
